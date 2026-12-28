@@ -1,0 +1,2615 @@
+{
+  "date": "2026-12-28",
+  "terms": [
+    {
+      "term": "Jordache jeans",
+      "signals": [
+        {
+          "term": "Jordache jeans",
+          "source": "wikipedia",
+          "level": 96.85714285714286,
+          "ratio": 1.006930693069307,
+          "z": 0.030033983215236874,
+          "detail": {
+            "article": "Jordache",
+            "recentDailyAvg": 97,
+            "baselineDailyAvg": 96
+          }
+        },
+        {
+          "term": "Jordache jeans",
+          "source": "youtube",
+          "level": 612340,
+          "ratio": 6.06215872540953,
+          "z": 9.556802510885255,
+          "detail": {
+            "recentVideoCount": 1311,
+            "topOutlierScore": 5.874823134981932
+          }
+        }
+      ],
+      "score": 86.8
+    },
+    {
+      "term": "Polaroid SX-70",
+      "signals": [
+        {
+          "term": "Polaroid SX-70",
+          "source": "wikipedia",
+          "level": 144,
+          "ratio": 1.435727002967359,
+          "z": 2.9775957569253766,
+          "detail": {
+            "article": "Polaroid_SX-70",
+            "recentDailyAvg": 144,
+            "baselineDailyAvg": 100
+          }
+        }
+      ],
+      "score": 79.2
+    },
+    {
+      "term": "Caboodles",
+      "signals": [
+        {
+          "term": "Caboodles",
+          "source": "wikipedia",
+          "level": 848.7142857142857,
+          "ratio": 2.485080870050195,
+          "z": 6.096851046852741,
+          "detail": {
+            "article": "Shithead_(card_game)",
+            "recentDailyAvg": 849,
+            "baselineDailyAvg": 342
+          }
+        },
+        {
+          "term": "Caboodles",
+          "source": "youtube",
+          "level": 2522150,
+          "ratio": 1.6268551158748195,
+          "z": 0.8340084717806624,
+          "detail": {
+            "recentVideoCount": 74737,
+            "topOutlierScore": 0.31341728831561055
+          }
+        }
+      ],
+      "score": 79.1
+    },
+    {
+      "term": "drive-in theater",
+      "signals": [
+        {
+          "term": "drive-in theater",
+          "source": "wikipedia",
+          "level": 108.71428571428571,
+          "ratio": 0.9362312897272913,
+          "z": -0.31081293193109666,
+          "detail": {
+            "article": "Drive-in_theater",
+            "recentDailyAvg": 109,
+            "baselineDailyAvg": 116
+          }
+        },
+        {
+          "term": "drive-in theater",
+          "source": "youtube",
+          "level": 35807390,
+          "ratio": 12.003974797600446,
+          "z": 22.200939932583847,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 25.2379825241082
+          }
+        }
+      ],
+      "score": 77
+    },
+    {
+      "term": "Fire-King jadeite",
+      "signals": [
+        {
+          "term": "Fire-King jadeite",
+          "source": "wikipedia",
+          "level": 63.142857142857146,
+          "ratio": 1.5219512195121951,
+          "z": 2.166652755010159,
+          "detail": {
+            "article": "Fire-King",
+            "recentDailyAvg": 63,
+            "baselineDailyAvg": 41
+          }
+        }
+      ],
+      "score": 73.5
+    },
+    {
+      "term": "View-Master",
+      "signals": [
+        {
+          "term": "View-Master",
+          "source": "wikipedia",
+          "level": 170.57142857142858,
+          "ratio": 1.0578854105138809,
+          "z": 0.46588683193193836,
+          "detail": {
+            "article": "View-Master",
+            "recentDailyAvg": 171,
+            "baselineDailyAvg": 161
+          }
+        },
+        {
+          "term": "View-Master",
+          "source": "youtube",
+          "level": 3739921,
+          "ratio": 3.0157716816537476,
+          "z": 4.412980844551142,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 25.29232011525586
+          }
+        }
+      ],
+      "score": 73.4
+    },
+    {
+      "term": "Furby",
+      "signals": [
+        {
+          "term": "Furby",
+          "source": "wikipedia",
+          "level": 569.2857142857143,
+          "ratio": 1.6233832365821368,
+          "z": 4.317045677957261,
+          "detail": {
+            "article": "Furby",
+            "recentDailyAvg": 569,
+            "baselineDailyAvg": 351
+          }
+        },
+        {
+          "term": "Furby",
+          "source": "youtube",
+          "level": 9201660,
+          "ratio": 1.123220241947848,
+          "z": 0.4379043759505925,
+          "detail": {
+            "recentVideoCount": 705924,
+            "topOutlierScore": 4.872123660320906
+          }
+        }
+      ],
+      "score": 73.2
+    },
+    {
+      "term": "Micro Machines",
+      "signals": [
+        {
+          "term": "Micro Machines",
+          "source": "wikipedia",
+          "level": 206.28571428571428,
+          "ratio": 1.7906375942957529,
+          "z": 4.175138061689491,
+          "detail": {
+            "article": "Micro_Machines",
+            "recentDailyAvg": 206,
+            "baselineDailyAvg": 115
+          }
+        },
+        {
+          "term": "Micro Machines",
+          "source": "youtube",
+          "level": 2530058,
+          "ratio": 3.4919428915166764,
+          "z": 3.587486083970273,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 40.46528540397314
+          }
+        }
+      ],
+      "score": 72.9
+    },
+    {
+      "term": "Fraggle Rock",
+      "signals": [
+        {
+          "term": "Fraggle Rock",
+          "source": "wikipedia",
+          "level": 1279.7142857142858,
+          "ratio": 1.836690758111641,
+          "z": 4.073582292007156,
+          "detail": {
+            "article": "Fraggle_Rock",
+            "recentDailyAvg": 1280,
+            "baselineDailyAvg": 697
+          }
+        },
+        {
+          "term": "Fraggle Rock",
+          "source": "youtube",
+          "level": 943152,
+          "ratio": 2.0829343955641897,
+          "z": 1.5956179139660318,
+          "detail": {
+            "recentVideoCount": 96560,
+            "topOutlierScore": 0.28922011603583214
+          }
+        }
+      ],
+      "score": 72.6
+    },
+    {
+      "term": "scrunchie",
+      "signals": [
+        {
+          "term": "scrunchie",
+          "source": "wikipedia",
+          "level": 60.42857142857143,
+          "ratio": 1.0053475935828877,
+          "z": 0.03030046238209432,
+          "detail": {
+            "article": "Scrunchie",
+            "recentDailyAvg": 60,
+            "baselineDailyAvg": 60
+          }
+        },
+        {
+          "term": "scrunchie",
+          "source": "youtube",
+          "level": 118349503,
+          "ratio": 2.046025081358964,
+          "z": 2.9791428144156886,
+          "detail": {
+            "recentVideoCount": 989702,
+            "topOutlierScore": 35.52150464280236
+          }
+        }
+      ],
+      "score": 71.8
+    },
+    {
+      "term": "Monchhichi",
+      "signals": [
+        {
+          "term": "Monchhichi",
+          "source": "wikipedia",
+          "level": 685.1428571428571,
+          "ratio": 1.4396998123827391,
+          "z": 3.4756783949631633,
+          "detail": {
+            "article": "Monchhichi",
+            "recentDailyAvg": 685,
+            "baselineDailyAvg": 476
+          }
+        },
+        {
+          "term": "Monchhichi",
+          "source": "youtube",
+          "level": 2919641,
+          "ratio": 0.9814781083742037,
+          "z": -0.06619129856659775,
+          "detail": {
+            "recentVideoCount": 68111,
+            "topOutlierScore": 1.1489255524607407
+          }
+        }
+      ],
+      "score": 71.5
+    },
+    {
+      "term": "MTV VJs",
+      "signals": [
+        {
+          "term": "MTV VJs",
+          "source": "wikipedia",
+          "level": 1396.4285714285713,
+          "ratio": 0.8559919436052366,
+          "z": -0.3999511166701875,
+          "detail": {
+            "article": "MTV",
+            "recentDailyAvg": 1396,
+            "baselineDailyAvg": 1631
+          }
+        },
+        {
+          "term": "MTV VJs",
+          "source": "youtube",
+          "level": 1836672,
+          "ratio": 2.538173137914531,
+          "z": 3.654636684339359,
+          "detail": {
+            "recentVideoCount": 11191,
+            "topOutlierScore": 0.8295754175586988
+          }
+        }
+      ],
+      "score": 71.2
+    },
+    {
+      "term": "Cabbage Patch Kids",
+      "signals": [
+        {
+          "term": "Cabbage Patch Kids",
+          "source": "wikipedia",
+          "level": 516.1428571428571,
+          "ratio": 1.6487051754953037,
+          "z": 2.7308994381324383,
+          "detail": {
+            "article": "Cabbage_Patch_Kids",
+            "recentDailyAvg": 516,
+            "baselineDailyAvg": 313
+          }
+        },
+        {
+          "term": "Cabbage Patch Kids",
+          "source": "youtube",
+          "level": 5897307,
+          "ratio": 1.0647020319800482,
+          "z": 0.13869291421238714,
+          "detail": {
+            "recentVideoCount": 191481,
+            "topOutlierScore": 3.8180138917241226
+          }
+        }
+      ],
+      "score": 70.5
+    },
+    {
+      "term": "overhead projector",
+      "signals": [
+        {
+          "term": "overhead projector",
+          "source": "wikipedia",
+          "level": 77.71428571428571,
+          "ratio": 0.36821027694737435,
+          "z": -0.20816477304334166,
+          "detail": {
+            "article": "Overhead_projector",
+            "recentDailyAvg": 78,
+            "baselineDailyAvg": 211
+          }
+        },
+        {
+          "term": "overhead projector",
+          "source": "youtube",
+          "level": 9059323,
+          "ratio": 4.6859979844401485,
+          "z": 3.2732115088804696,
+          "detail": {
+            "recentVideoCount": 112636,
+            "topOutlierScore": 21.699850288451266
+          }
+        }
+      ],
+      "score": 70.1
+    },
+    {
+      "term": "Starter jacket",
+      "signals": [
+        {
+          "term": "Starter jacket",
+          "source": "wikipedia",
+          "level": 83,
+          "ratio": 1.067033976124885,
+          "z": 0.39589556032508555,
+          "detail": {
+            "article": "Starter_(clothing_line)",
+            "recentDailyAvg": 83,
+            "baselineDailyAvg": 78
+          }
+        },
+        {
+          "term": "Starter jacket",
+          "source": "youtube",
+          "level": 2286598,
+          "ratio": 4.023393077366425,
+          "z": 2.431087034942594,
+          "detail": {
+            "recentVideoCount": 964576,
+            "topOutlierScore": 0.5895831680948715
+          }
+        }
+      ],
+      "score": 68.8
+    },
+    {
+      "term": "Pyrex Butterprint",
+      "signals": [
+        {
+          "term": "Pyrex Butterprint",
+          "source": "wikipedia",
+          "level": 283.7142857142857,
+          "ratio": 1.244555851480495,
+          "z": 1.4064910553214656,
+          "detail": {
+            "article": "Pyrex",
+            "recentDailyAvg": 284,
+            "baselineDailyAvg": 228
+          }
+        }
+      ],
+      "score": 68
+    },
+    {
+      "term": "Pyrex Gooseberry",
+      "signals": [
+        {
+          "term": "Pyrex Gooseberry",
+          "source": "wikipedia",
+          "level": 283.7142857142857,
+          "ratio": 1.244555851480495,
+          "z": 1.4064910553214656,
+          "detail": {
+            "article": "Pyrex",
+            "recentDailyAvg": 284,
+            "baselineDailyAvg": 228
+          }
+        }
+      ],
+      "score": 68
+    },
+    {
+      "term": "Pyrex Friendship",
+      "signals": [
+        {
+          "term": "Pyrex Friendship",
+          "source": "wikipedia",
+          "level": 283.7142857142857,
+          "ratio": 1.244555851480495,
+          "z": 1.4064910553214656,
+          "detail": {
+            "article": "Pyrex",
+            "recentDailyAvg": 284,
+            "baselineDailyAvg": 228
+          }
+        }
+      ],
+      "score": 68
+    },
+    {
+      "term": "mimeograph",
+      "signals": [
+        {
+          "term": "mimeograph",
+          "source": "wikipedia",
+          "level": 176.42857142857142,
+          "ratio": 0.7753479125248509,
+          "z": -1.5628005546160282,
+          "detail": {
+            "article": "Mimeograph",
+            "recentDailyAvg": 176,
+            "baselineDailyAvg": 228
+          }
+        },
+        {
+          "term": "mimeograph",
+          "source": "youtube",
+          "level": 870935,
+          "ratio": 2.869266370811996,
+          "z": 2.2153204890375027,
+          "detail": {
+            "recentVideoCount": 21044,
+            "topOutlierScore": 1.2864854184012398
+          }
+        }
+      ],
+      "score": 66.9
+    },
+    {
+      "term": "Lite-Brite",
+      "signals": [
+        {
+          "term": "Lite-Brite",
+          "source": "wikipedia",
+          "level": 159.28571428571428,
+          "ratio": 1.6435327355361748,
+          "z": 2.5147307905572442,
+          "detail": {
+            "article": "Lite-Brite",
+            "recentDailyAvg": 159,
+            "baselineDailyAvg": 97
+          }
+        },
+        {
+          "term": "Lite-Brite",
+          "source": "youtube",
+          "level": 2988309,
+          "ratio": 1.5021701590301724,
+          "z": 1.5069680508515761,
+          "detail": {
+            "recentVideoCount": 139686,
+            "topOutlierScore": 22.14694814686775
+          }
+        }
+      ],
+      "score": 66.3
+    },
+    {
+      "term": "Nintendo Entertainment System",
+      "signals": [
+        {
+          "term": "Nintendo Entertainment System",
+          "source": "wikipedia",
+          "level": 1599.857142857143,
+          "ratio": 1.060938351135637,
+          "z": 0.9121949973010921,
+          "detail": {
+            "article": "Nintendo_Entertainment_System",
+            "recentDailyAvg": 1600,
+            "baselineDailyAvg": 1508
+          }
+        }
+      ],
+      "score": 66.3
+    },
+    {
+      "term": "Saturday morning cartoons",
+      "signals": [
+        {
+          "term": "Saturday morning cartoons",
+          "source": "wikipedia",
+          "level": 151.71428571428572,
+          "ratio": 0.8398023064250413,
+          "z": -1.1271137646693854,
+          "detail": {
+            "article": "Saturday-morning_cartoon",
+            "recentDailyAvg": 152,
+            "baselineDailyAvg": 181
+          }
+        },
+        {
+          "term": "Saturday morning cartoons",
+          "source": "youtube",
+          "level": 24746946,
+          "ratio": 2.5819765878855057,
+          "z": 2.425818392333662,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 4.569648775311578
+          }
+        }
+      ],
+      "score": 65.7
+    },
+    {
+      "term": "shopping mall arcade",
+      "signals": [
+        {
+          "term": "shopping mall arcade",
+          "source": "wikipedia",
+          "level": 90.57142857142857,
+          "ratio": 0.9115744069015096,
+          "z": -0.47961581770747025,
+          "detail": {
+            "article": "Amusement_arcade",
+            "recentDailyAvg": 91,
+            "baselineDailyAvg": 99
+          }
+        },
+        {
+          "term": "shopping mall arcade",
+          "source": "youtube",
+          "level": 152432448,
+          "ratio": 4.7758513174126085,
+          "z": 2.265192532184459,
+          "detail": {
+            "recentVideoCount": 612319,
+            "topOutlierScore": 9.748545493732287
+          }
+        }
+      ],
+      "score": 64.7
+    },
+    {
+      "term": "Zenith console television",
+      "signals": [
+        {
+          "term": "Zenith console television",
+          "source": "wikipedia",
+          "level": 210,
+          "ratio": 1.1425610466999159,
+          "z": 1.1476478315154064,
+          "detail": {
+            "article": "Zenith_Electronics",
+            "recentDailyAvg": 210,
+            "baselineDailyAvg": 184
+          }
+        }
+      ],
+      "score": 64.5
+    },
+    {
+      "term": "Teddy Ruxpin",
+      "signals": [
+        {
+          "term": "Teddy Ruxpin",
+          "source": "wikipedia",
+          "level": 263.7142857142857,
+          "ratio": 1.2682926829268293,
+          "z": 1.8374979630240935,
+          "detail": {
+            "article": "Teddy_Ruxpin",
+            "recentDailyAvg": 264,
+            "baselineDailyAvg": 208
+          }
+        },
+        {
+          "term": "Teddy Ruxpin",
+          "source": "youtube",
+          "level": 995200,
+          "ratio": 1.6408745487850986,
+          "z": 0.9687011983408927,
+          "detail": {
+            "recentVideoCount": 35506,
+            "topOutlierScore": 2.2347312069345633
+          }
+        }
+      ],
+      "score": 63
+    },
+    {
+      "term": "The Oregon Trail game",
+      "signals": [
+        {
+          "term": "The Oregon Trail game",
+          "source": "wikipedia",
+          "level": 118.28571428571429,
+          "ratio": 0.6726238830219334,
+          "z": -1.1200881427861435,
+          "detail": {
+            "article": "The_Oregon_Trail_(1985_video_game)",
+            "recentDailyAvg": 118,
+            "baselineDailyAvg": 176
+          }
+        },
+        {
+          "term": "The Oregon Trail game",
+          "source": "youtube",
+          "level": 11808287,
+          "ratio": 1.8214611755965335,
+          "z": 1.9828729032701926,
+          "detail": {
+            "recentVideoCount": 724999,
+            "topOutlierScore": 0.9082256737452509
+          }
+        }
+      ],
+      "score": 62.5
+    },
+    {
+      "term": "Trapper Keeper",
+      "signals": [
+        {
+          "term": "Trapper Keeper",
+          "source": "wikipedia",
+          "level": 66.28571428571429,
+          "ratio": 0.7232108065982596,
+          "z": -1.1217319188599548,
+          "detail": {
+            "article": "Trapper_Keeper",
+            "recentDailyAvg": 66,
+            "baselineDailyAvg": 92
+          }
+        },
+        {
+          "term": "Trapper Keeper",
+          "source": "youtube",
+          "level": 219782,
+          "ratio": 1.4795221292804766,
+          "z": 1.7036385495927886,
+          "detail": {
+            "recentVideoCount": 56019,
+            "topOutlierScore": 1.518295188522411
+          }
+        }
+      ],
+      "score": 62.4
+    },
+    {
+      "term": "Etch A Sketch",
+      "signals": [
+        {
+          "term": "Etch A Sketch",
+          "source": "wikipedia",
+          "level": 182,
+          "ratio": 0.7898326100433974,
+          "z": -0.1263703277460259,
+          "detail": {
+            "article": "Etch_A_Sketch",
+            "recentDailyAvg": 182,
+            "baselineDailyAvg": 230
+          }
+        },
+        {
+          "term": "Etch A Sketch",
+          "source": "youtube",
+          "level": 42703697,
+          "ratio": 1.4739502760242968,
+          "z": 1.9519387262180858,
+          "detail": {
+            "recentVideoCount": 159279,
+            "topOutlierScore": 119.88452036434127
+          }
+        }
+      ],
+      "score": 62.2
+    },
+    {
+      "term": "Simon electronic game",
+      "signals": [
+        {
+          "term": "Simon electronic game",
+          "source": "wikipedia",
+          "level": 218.85714285714286,
+          "ratio": 1.204008121029537,
+          "z": 1.8736044946346908,
+          "detail": {
+            "article": "Simon_(game)",
+            "recentDailyAvg": 219,
+            "baselineDailyAvg": 182
+          }
+        },
+        {
+          "term": "Simon electronic game",
+          "source": "youtube",
+          "level": 3895472,
+          "ratio": 0.5901406506212988,
+          "z": -0.7704539307052701,
+          "detail": {
+            "recentVideoCount": 475105,
+            "topOutlierScore": 4.303910097236487
+          }
+        }
+      ],
+      "score": 61.6
+    },
+    {
+      "term": "Swatch watch",
+      "signals": [
+        {
+          "term": "Swatch watch",
+          "source": "wikipedia",
+          "level": 223.42857142857142,
+          "ratio": 1.0608184490165045,
+          "z": 0.46705612315911127,
+          "detail": {
+            "article": "Swatch",
+            "recentDailyAvg": 223,
+            "baselineDailyAvg": 211
+          }
+        },
+        {
+          "term": "Swatch watch",
+          "source": "youtube",
+          "level": 31411004,
+          "ratio": 1.5629669967252882,
+          "z": 1.5208936286813608,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 19.39469402083591
+          }
+        }
+      ],
+      "score": 61.1
+    },
+    {
+      "term": "mixtape",
+      "signals": [
+        {
+          "term": "mixtape",
+          "source": "wikipedia",
+          "level": 298.7142857142857,
+          "ratio": 1.1239417693169094,
+          "z": 0.8802322555676064,
+          "detail": {
+            "article": "Mixtape",
+            "recentDailyAvg": 299,
+            "baselineDailyAvg": 266
+          }
+        }
+      ],
+      "score": 61
+    },
+    {
+      "term": "Scholastic Book Fair",
+      "signals": [
+        {
+          "term": "Scholastic Book Fair",
+          "source": "wikipedia",
+          "level": 341.7142857142857,
+          "ratio": 0.8970280321260039,
+          "z": -0.7836166565517788,
+          "detail": {
+            "article": "Scholastic_Corporation",
+            "recentDailyAvg": 342,
+            "baselineDailyAvg": 381
+          }
+        },
+        {
+          "term": "Scholastic Book Fair",
+          "source": "youtube",
+          "level": 16099413,
+          "ratio": 3.052656563205912,
+          "z": 1.7776577848256125,
+          "detail": {
+            "recentVideoCount": 154248,
+            "topOutlierScore": 104.04987413641395
+          }
+        }
+      ],
+      "score": 60.7
+    },
+    {
+      "term": "Polly Pocket",
+      "signals": [
+        {
+          "term": "Polly Pocket",
+          "source": "wikipedia",
+          "level": 184.14285714285714,
+          "ratio": 1.2632094732543895,
+          "z": 1.5940375090417467,
+          "detail": {
+            "article": "Polly_Pocket",
+            "recentDailyAvg": 184,
+            "baselineDailyAvg": 146
+          }
+        },
+        {
+          "term": "Polly Pocket",
+          "source": "youtube",
+          "level": 4641280,
+          "ratio": 0.4044154129554611,
+          "z": -1.6039839048535054,
+          "detail": {
+            "recentVideoCount": 889811,
+            "topOutlierScore": 2.3286659911097103
+          }
+        }
+      ],
+      "score": 58.9
+    },
+    {
+      "term": "70s nostalgia",
+      "signals": [
+        {
+          "term": "70s nostalgia",
+          "source": "wikipedia",
+          "level": 71.28571428571429,
+          "ratio": 1.4277539341917025,
+          "z": 1.9635227252790963,
+          "detail": {
+            "article": "1970s_nostalgia",
+            "recentDailyAvg": 71,
+            "baselineDailyAvg": 50
+          }
+        },
+        {
+          "term": "70s nostalgia",
+          "source": "youtube",
+          "level": 51754305,
+          "ratio": 1.5745915933228227,
+          "z": 1.2250623436467183,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 72.31014385410205
+          }
+        }
+      ],
+      "score": 58.3
+    },
+    {
+      "term": "Glo Worm",
+      "signals": [
+        {
+          "term": "Glo Worm",
+          "source": "wikipedia",
+          "level": 51.857142857142854,
+          "ratio": 1.261877172653534,
+          "z": 1.139507878283919,
+          "detail": {
+            "article": "Glo_Worm",
+            "recentDailyAvg": 52,
+            "baselineDailyAvg": 41
+          }
+        },
+        {
+          "term": "Glo Worm",
+          "source": "youtube",
+          "level": 138426,
+          "ratio": 1.850286889743727,
+          "z": 1.5435644211435309,
+          "detail": {
+            "recentVideoCount": 32632,
+            "topOutlierScore": 0.08232366255472837
+          }
+        }
+      ],
+      "score": 58.2
+    },
+    {
+      "term": "My Little Pony G1",
+      "signals": [
+        {
+          "term": "My Little Pony G1",
+          "source": "wikipedia",
+          "level": 764.1428571428571,
+          "ratio": 0.8496995049111752,
+          "z": -1.2353368199955788,
+          "detail": {
+            "article": "My_Little_Pony",
+            "recentDailyAvg": 764,
+            "baselineDailyAvg": 899
+          }
+        },
+        {
+          "term": "My Little Pony G1",
+          "source": "youtube",
+          "level": 39105481,
+          "ratio": 1.5589446574162666,
+          "z": 1.495764450321943,
+          "detail": {
+            "recentVideoCount": 91642,
+            "topOutlierScore": 50.41922204100121
+          }
+        }
+      ],
+      "score": 58
+    },
+    {
+      "term": "Beanie Babies",
+      "signals": [
+        {
+          "term": "Beanie Babies",
+          "source": "wikipedia",
+          "level": 345.42857142857144,
+          "ratio": 1.0086557513817918,
+          "z": 0.04415652826952858,
+          "detail": {
+            "article": "Beanie_Babies",
+            "recentDailyAvg": 345,
+            "baselineDailyAvg": 342
+          }
+        },
+        {
+          "term": "Beanie Babies",
+          "source": "youtube",
+          "level": 18884850,
+          "ratio": 2.1195125231923853,
+          "z": 1.4733037508951201,
+          "detail": {
+            "recentVideoCount": 870439,
+            "topOutlierScore": 49.078267485869276
+          }
+        }
+      ],
+      "score": 57.6
+    },
+    {
+      "term": "My Buddy",
+      "signals": [
+        {
+          "term": "My Buddy",
+          "source": "youtube",
+          "level": 239958862,
+          "ratio": 1.5834228978479061,
+          "z": 1.3853592142568893,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 46.096916571872214
+          }
+        }
+      ],
+      "score": 56.6
+    },
+    {
+      "term": "estate sale finds",
+      "signals": [
+        {
+          "term": "estate sale finds",
+          "source": "youtube",
+          "level": 7780182,
+          "ratio": 1.3292058061502179,
+          "z": 1.8869912622897154,
+          "detail": {
+            "recentVideoCount": 723514,
+            "topOutlierScore": 10.896629460178712
+          }
+        }
+      ],
+      "score": 56.2
+    },
+    {
+      "term": "Lisa Frank",
+      "signals": [
+        {
+          "term": "Lisa Frank",
+          "source": "wikipedia",
+          "level": 245.57142857142858,
+          "ratio": 0.6682865195840217,
+          "z": -0.6907115192370783,
+          "detail": {
+            "article": "Lisa_Frank",
+            "recentDailyAvg": 246,
+            "baselineDailyAvg": 367
+          }
+        },
+        {
+          "term": "Lisa Frank",
+          "source": "youtube",
+          "level": 5153164,
+          "ratio": 1.7158578815711771,
+          "z": 1.1077975975123362,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 0.609495418265453
+          }
+        }
+      ],
+      "score": 56.1
+    },
+    {
+      "term": "macrame plant hanger",
+      "signals": [
+        {
+          "term": "macrame plant hanger",
+          "source": "wikipedia",
+          "level": 168.85714285714286,
+          "ratio": 1.0911608585275792,
+          "z": 0.5996958862593026,
+          "detail": {
+            "article": "Macramé",
+            "recentDailyAvg": 169,
+            "baselineDailyAvg": 155
+          }
+        }
+      ],
+      "score": 55.6
+    },
+    {
+      "term": "Big Wheel trike",
+      "signals": [
+        {
+          "term": "Big Wheel trike",
+          "source": "wikipedia",
+          "level": 65.14285714285714,
+          "ratio": 1.271670927260051,
+          "z": 1.3851151809952158,
+          "detail": {
+            "article": "Big_Wheel_(tricycle)",
+            "recentDailyAvg": 65,
+            "baselineDailyAvg": 51
+          }
+        },
+        {
+          "term": "Big Wheel trike",
+          "source": "youtube",
+          "level": 162042,
+          "ratio": 0.029979708472171015,
+          "z": -1.269868884235203,
+          "detail": {
+            "recentVideoCount": 224019,
+            "topOutlierScore": 2.4304652522435872
+          }
+        }
+      ],
+      "score": 54.6
+    },
+    {
+      "term": "Strawberry Shortcake doll",
+      "signals": [
+        {
+          "term": "Strawberry Shortcake doll",
+          "source": "wikipedia",
+          "level": 453.7142857142857,
+          "ratio": 1.0773710247349824,
+          "z": 0.40960314738161857,
+          "detail": {
+            "article": "Strawberry_Shortcake",
+            "recentDailyAvg": 454,
+            "baselineDailyAvg": 421
+          }
+        },
+        {
+          "term": "Strawberry Shortcake doll",
+          "source": "youtube",
+          "level": 10169237,
+          "ratio": 2.376050844687166,
+          "z": 1.2028917152808722,
+          "detail": {
+            "recentVideoCount": 869684,
+            "topOutlierScore": 4.661797575546852
+          }
+        }
+      ],
+      "score": 54.4
+    },
+    {
+      "term": "Transformers G1",
+      "signals": [
+        {
+          "term": "Transformers G1",
+          "source": "wikipedia",
+          "level": 58.857142857142854,
+          "ratio": 1.2709511568123393,
+          "z": 1.1933691192809024,
+          "detail": {
+            "article": "Transformers_(toy_line)",
+            "recentDailyAvg": 59,
+            "baselineDailyAvg": 46
+          }
+        },
+        {
+          "term": "Transformers G1",
+          "source": "youtube",
+          "level": 13949810,
+          "ratio": 0.4876224413538133,
+          "z": -1.6190341339431835,
+          "detail": {
+            "recentVideoCount": 616567,
+            "topOutlierScore": 14.083701884339794
+          }
+        }
+      ],
+      "score": 54.2
+    },
+    {
+      "term": "Woolworth lunch counter",
+      "signals": [
+        {
+          "term": "Woolworth lunch counter",
+          "source": "wikipedia",
+          "level": 169.85714285714286,
+          "ratio": 1.045045045045045,
+          "z": 0.352779692853812,
+          "detail": {
+            "article": "F._W._Woolworth_Company",
+            "recentDailyAvg": 170,
+            "baselineDailyAvg": 163
+          }
+        },
+        {
+          "term": "Woolworth lunch counter",
+          "source": "youtube",
+          "level": 1373852,
+          "ratio": 1.3613811436657357,
+          "z": 1.2424125853855958,
+          "detail": {
+            "recentVideoCount": 20348,
+            "topOutlierScore": 4.551087666381363
+          }
+        }
+      ],
+      "score": 53.6
+    },
+    {
+      "term": "Sit'n Spin",
+      "signals": [
+        {
+          "term": "Sit'n Spin",
+          "source": "youtube",
+          "level": 145829,
+          "ratio": 1.6217989128112555,
+          "z": 0.7475935244184695,
+          "detail": {
+            "recentVideoCount": 1297,
+            "topOutlierScore": 0.017098591625672455
+          }
+        }
+      ],
+      "score": 53.1
+    },
+    {
+      "term": "Casey Kasem American Top 40",
+      "signals": [
+        {
+          "term": "Casey Kasem American Top 40",
+          "source": "wikipedia",
+          "level": 157.42857142857142,
+          "ratio": 1.0500238208670796,
+          "z": 0.226888277172404,
+          "detail": {
+            "article": "American_Top_40",
+            "recentDailyAvg": 157,
+            "baselineDailyAvg": 150
+          }
+        },
+        {
+          "term": "Casey Kasem American Top 40",
+          "source": "youtube",
+          "level": 628429,
+          "ratio": 1.6083074991170585,
+          "z": 1.0782576002738216,
+          "detail": {
+            "recentVideoCount": 5987,
+            "topOutlierScore": 0.3650931169504466
+          }
+        }
+      ],
+      "score": 53.1
+    },
+    {
+      "term": "avocado green appliances",
+      "signals": [
+        {
+          "term": "avocado green appliances",
+          "source": "wikipedia",
+          "level": 91.71428571428571,
+          "ratio": 1.0844594594594594,
+          "z": 0.47191930099400176,
+          "detail": {
+            "article": "Shades_of_chartreuse",
+            "recentDailyAvg": 92,
+            "baselineDailyAvg": 85
+          }
+        }
+      ],
+      "score": 52.6
+    },
+    {
+      "term": "Kmart Blue Light Special",
+      "signals": [
+        {
+          "term": "Kmart Blue Light Special",
+          "source": "wikipedia",
+          "level": 1131.7142857142858,
+          "ratio": 1.0250482526606355,
+          "z": 0.08526834860028516,
+          "detail": {
+            "article": "Kmart",
+            "recentDailyAvg": 1132,
+            "baselineDailyAvg": 1104
+          }
+        },
+        {
+          "term": "Kmart Blue Light Special",
+          "source": "youtube",
+          "level": 982853,
+          "ratio": 1.5238285635436113,
+          "z": 0.908888914663375,
+          "detail": {
+            "recentVideoCount": 201107,
+            "topOutlierScore": 4.759523790179795
+          }
+        }
+      ],
+      "score": 50.2
+    },
+    {
+      "term": "Fruit Stripe gum",
+      "signals": [
+        {
+          "term": "Fruit Stripe gum",
+          "source": "wikipedia",
+          "level": 89.14285714285714,
+          "ratio": 1.037262778778224,
+          "z": 0.1562944873816573,
+          "detail": {
+            "article": "Fruit_Stripe",
+            "recentDailyAvg": 89,
+            "baselineDailyAvg": 86
+          }
+        },
+        {
+          "term": "Fruit Stripe gum",
+          "source": "youtube",
+          "level": 93830,
+          "ratio": 1.2901239754646217,
+          "z": 0.48490949694066415,
+          "detail": {
+            "recentVideoCount": 2001,
+            "topOutlierScore": 0.26867736491729954
+          }
+        }
+      ],
+      "score": 50.1
+    },
+    {
+      "term": "vinyl record collecting",
+      "signals": [
+        {
+          "term": "vinyl record collecting",
+          "source": "youtube",
+          "level": 22196222,
+          "ratio": 1.5516414515931143,
+          "z": 0.9596408149387787,
+          "detail": {
+            "recentVideoCount": 818548,
+            "topOutlierScore": 74.36811442883364
+          }
+        }
+      ],
+      "score": 49.5
+    },
+    {
+      "term": "The Electric Company",
+      "signals": [
+        {
+          "term": "The Electric Company",
+          "source": "wikipedia",
+          "level": 332.57142857142856,
+          "ratio": 0.8844424745140251,
+          "z": -0.2947627805886669,
+          "detail": {
+            "article": "The_Electric_Company",
+            "recentDailyAvg": 333,
+            "baselineDailyAvg": 376
+          }
+        },
+        {
+          "term": "The Electric Company",
+          "source": "youtube",
+          "level": 33436985,
+          "ratio": 1.5887001778326313,
+          "z": 1.0392905548637712,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 19.145751217259736
+          }
+        }
+      ],
+      "score": 48.2
+    },
+    {
+      "term": "Game Boy",
+      "signals": [
+        {
+          "term": "Game Boy",
+          "source": "wikipedia",
+          "level": 1175.5714285714287,
+          "ratio": 0.9978476369478886,
+          "z": -0.031326146165823375,
+          "detail": {
+            "article": "Game_Boy",
+            "recentDailyAvg": 1176,
+            "baselineDailyAvg": 1178
+          }
+        }
+      ],
+      "score": 47.7
+    },
+    {
+      "term": "Commodore 64",
+      "signals": [
+        {
+          "term": "Commodore 64",
+          "source": "wikipedia",
+          "level": 878.7142857142857,
+          "ratio": 0.9168167534064514,
+          "z": -0.5583099575966364,
+          "detail": {
+            "article": "Commodore_64",
+            "recentDailyAvg": 879,
+            "baselineDailyAvg": 958
+          }
+        }
+      ],
+      "score": 47.4
+    },
+    {
+      "term": "Tupperware Servalier",
+      "signals": [
+        {
+          "term": "Tupperware Servalier",
+          "source": "wikipedia",
+          "level": 415,
+          "ratio": 1.0319715808170515,
+          "z": 0.14932221711215046,
+          "detail": {
+            "article": "Tupperware",
+            "recentDailyAvg": 415,
+            "baselineDailyAvg": 402
+          }
+        }
+      ],
+      "score": 47.2
+    },
+    {
+      "term": "Atari 2600",
+      "signals": [
+        {
+          "term": "Atari 2600",
+          "source": "wikipedia",
+          "level": 712,
+          "ratio": 0.9373413158637119,
+          "z": -0.4644190223670627,
+          "detail": {
+            "article": "Atari_2600",
+            "recentDailyAvg": 712,
+            "baselineDailyAvg": 760
+          }
+        }
+      ],
+      "score": 47.1
+    },
+    {
+      "term": "Pound Puppies",
+      "signals": [
+        {
+          "term": "Pound Puppies",
+          "source": "wikipedia",
+          "level": 93,
+          "ratio": 1.161635687732342,
+          "z": 0.6980619547383138,
+          "detail": {
+            "article": "Pound_Puppies",
+            "recentDailyAvg": 93,
+            "baselineDailyAvg": 80
+          }
+        },
+        {
+          "term": "Pound Puppies",
+          "source": "youtube",
+          "level": 12494696,
+          "ratio": 0.5033174281679301,
+          "z": -0.30630500526190063,
+          "detail": {
+            "recentVideoCount": 455986,
+            "topOutlierScore": 6.7463837290547595
+          }
+        }
+      ],
+      "score": 46.8
+    },
+    {
+      "term": "Tab cola",
+      "signals": [
+        {
+          "term": "Tab cola",
+          "source": "wikipedia",
+          "level": 426,
+          "ratio": 0.9938343609398433,
+          "z": -0.028454859139165328,
+          "detail": {
+            "article": "Tab_(drink)",
+            "recentDailyAvg": 426,
+            "baselineDailyAvg": 429
+          }
+        }
+      ],
+      "score": 46.6
+    },
+    {
+      "term": "Sony Walkman",
+      "signals": [
+        {
+          "term": "Sony Walkman",
+          "source": "wikipedia",
+          "level": 394.42857142857144,
+          "ratio": 0.8549090439943234,
+          "z": -0.5434361052003924,
+          "detail": {
+            "article": "Walkman",
+            "recentDailyAvg": 394,
+            "baselineDailyAvg": 461
+          }
+        }
+      ],
+      "score": 46.5
+    },
+    {
+      "term": "Toys R Us",
+      "signals": [
+        {
+          "term": "Toys R Us",
+          "source": "youtube",
+          "level": 31592046,
+          "ratio": 1.2074863535295743,
+          "z": 0.6761445617521934,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 29.611217794844872
+          }
+        }
+      ],
+      "score": 46.4
+    },
+    {
+      "term": "Zima",
+      "signals": [
+        {
+          "term": "Zima",
+          "source": "wikipedia",
+          "level": 244.57142857142858,
+          "ratio": 0.7684883851419594,
+          "z": -1.5330484381736198,
+          "detail": {
+            "article": "Zima_(drink)",
+            "recentDailyAvg": 245,
+            "baselineDailyAvg": 318
+          }
+        }
+      ],
+      "score": 46
+    },
+    {
+      "term": "Rainbow Brite",
+      "signals": [
+        {
+          "term": "Rainbow Brite",
+          "source": "wikipedia",
+          "level": 128,
+          "ratio": 1.1025430680885973,
+          "z": 0.48578927529259963,
+          "detail": {
+            "article": "Rainbow_Brite",
+            "recentDailyAvg": 128,
+            "baselineDailyAvg": 116
+          }
+        },
+        {
+          "term": "Rainbow Brite",
+          "source": "youtube",
+          "level": 1763294,
+          "ratio": 1.4864898705531426,
+          "z": 0.6446082437343318,
+          "detail": {
+            "recentVideoCount": 122191,
+            "topOutlierScore": 0.24888832429833324
+          }
+        }
+      ],
+      "score": 45.9
+    },
+    {
+      "term": "Crystal Pepsi",
+      "signals": [
+        {
+          "term": "Crystal Pepsi",
+          "source": "wikipedia",
+          "level": 162.71428571428572,
+          "ratio": 0.6529403334448001,
+          "z": -1.814982603359094,
+          "detail": {
+            "article": "Crystal_Pepsi",
+            "recentDailyAvg": 163,
+            "baselineDailyAvg": 249
+          }
+        }
+      ],
+      "score": 45.5
+    },
+    {
+      "term": "Betamax",
+      "signals": [
+        {
+          "term": "Betamax",
+          "source": "wikipedia",
+          "level": 395.57142857142856,
+          "ratio": 1.0063906472423296,
+          "z": 0.07001746285404348,
+          "detail": {
+            "article": "Betamax",
+            "recentDailyAvg": 396,
+            "baselineDailyAvg": 393
+          }
+        }
+      ],
+      "score": 45.3
+    },
+    {
+      "term": "boombox",
+      "signals": [
+        {
+          "term": "boombox",
+          "source": "wikipedia",
+          "level": 137,
+          "ratio": 0.7956305309734513,
+          "z": -1.4487548896425064,
+          "detail": {
+            "article": "Boombox",
+            "recentDailyAvg": 137,
+            "baselineDailyAvg": 172
+          }
+        }
+      ],
+      "score": 45.3
+    },
+    {
+      "term": "TGIF ABC",
+      "signals": [
+        {
+          "term": "TGIF ABC",
+          "source": "wikipedia",
+          "level": 160.14285714285714,
+          "ratio": 0.6606423730478342,
+          "z": -1.3384844461523475,
+          "detail": {
+            "article": "TGIF_(TV_programming_block)",
+            "recentDailyAvg": 160,
+            "baselineDailyAvg": 242
+          }
+        },
+        {
+          "term": "TGIF ABC",
+          "source": "youtube",
+          "level": 899152,
+          "ratio": 1.7127233984372852,
+          "z": 0.6988266131126751,
+          "detail": {
+            "recentVideoCount": 22243,
+            "topOutlierScore": 1.1319612817097502
+          }
+        }
+      ],
+      "score": 45.3
+    },
+    {
+      "term": "Ecto Cooler",
+      "signals": [
+        {
+          "term": "Ecto Cooler",
+          "source": "wikipedia",
+          "level": 89.28571428571429,
+          "ratio": 0.9094216078574028,
+          "z": -0.592550691288709,
+          "detail": {
+            "article": "Hi-C",
+            "recentDailyAvg": 89,
+            "baselineDailyAvg": 98
+          }
+        }
+      ],
+      "score": 44.9
+    },
+    {
+      "term": "Members Only jacket",
+      "signals": [
+        {
+          "term": "Members Only jacket",
+          "source": "youtube",
+          "level": 528173,
+          "ratio": 1.9927973407887836,
+          "z": 0.46160586862193986,
+          "detail": {
+            "recentVideoCount": 809987,
+            "topOutlierScore": 0.2814188510353575
+          }
+        }
+      ],
+      "score": 44.7
+    },
+    {
+      "term": "CorningWare Cornflower",
+      "signals": [
+        {
+          "term": "CorningWare Cornflower",
+          "source": "wikipedia",
+          "level": 142.85714285714286,
+          "ratio": 1.031903001117895,
+          "z": 0.07641057829271745,
+          "detail": {
+            "article": "CorningWare",
+            "recentDailyAvg": 143,
+            "baselineDailyAvg": 138
+          }
+        }
+      ],
+      "score": 44.3
+    },
+    {
+      "term": "Dunkaroos",
+      "signals": [
+        {
+          "term": "Dunkaroos",
+          "source": "wikipedia",
+          "level": 49.142857142857146,
+          "ratio": 0.8543046357615894,
+          "z": -0.5185531078659837,
+          "detail": {
+            "article": "Dunkaroos",
+            "recentDailyAvg": 49,
+            "baselineDailyAvg": 58
+          }
+        }
+      ],
+      "score": 44.3
+    },
+    {
+      "term": "Presidential Physical Fitness Test",
+      "signals": [
+        {
+          "term": "Presidential Physical Fitness Test",
+          "source": "wikipedia",
+          "level": 71.57142857142857,
+          "ratio": 0.6173118389978437,
+          "z": -1.67825366637338,
+          "detail": {
+            "article": "Presidential_Fitness_Test",
+            "recentDailyAvg": 72,
+            "baselineDailyAvg": 116
+          }
+        },
+        {
+          "term": "Presidential Physical Fitness Test",
+          "source": "youtube",
+          "level": 1028017,
+          "ratio": 1.183947281151734,
+          "z": 0.4756852751780748,
+          "detail": {
+            "recentVideoCount": 83729,
+            "topOutlierScore": 0.7549851836433872
+          }
+        }
+      ],
+      "score": 43
+    },
+    {
+      "term": "dial-up modem sound",
+      "signals": [
+        {
+          "term": "dial-up modem sound",
+          "source": "wikipedia",
+          "level": 168.42857142857142,
+          "ratio": 0.709350714464778,
+          "z": -1.817872906774334,
+          "detail": {
+            "article": "Dial-up_Internet_access",
+            "recentDailyAvg": 168,
+            "baselineDailyAvg": 237
+          }
+        }
+      ],
+      "score": 42.6
+    },
+    {
+      "term": "rotary phone",
+      "signals": [
+        {
+          "term": "rotary phone",
+          "source": "wikipedia",
+          "level": 157,
+          "ratio": 0.9082019144687005,
+          "z": -0.2995698604919573,
+          "detail": {
+            "article": "Rotary_dial",
+            "recentDailyAvg": 157,
+            "baselineDailyAvg": 173
+          }
+        }
+      ],
+      "score": 42.5
+    },
+    {
+      "term": "VHS camcorder",
+      "signals": [
+        {
+          "term": "VHS camcorder",
+          "source": "wikipedia",
+          "level": 144.42857142857142,
+          "ratio": 0.8351920693928129,
+          "z": -0.49000746863370914,
+          "detail": {
+            "article": "Camcorder",
+            "recentDailyAvg": 144,
+            "baselineDailyAvg": 173
+          }
+        }
+      ],
+      "score": 42.4
+    },
+    {
+      "term": "Sears Wish Book",
+      "signals": [
+        {
+          "term": "Sears Wish Book",
+          "source": "youtube",
+          "level": 454248,
+          "ratio": 1.3268095740365111,
+          "z": 0.31274621290517723,
+          "detail": {
+            "recentVideoCount": 67284,
+            "topOutlierScore": 0.8253863879275746
+          }
+        }
+      ],
+      "score": 42.2
+    },
+    {
+      "term": "Hi-C Double Fruit Cooler",
+      "signals": [
+        {
+          "term": "Hi-C Double Fruit Cooler",
+          "source": "wikipedia",
+          "level": 89.28571428571429,
+          "ratio": 0.9094216078574028,
+          "z": -0.592550691288709,
+          "detail": {
+            "article": "Hi-C",
+            "recentDailyAvg": 89,
+            "baselineDailyAvg": 98
+          }
+        }
+      ],
+      "score": 41.9
+    },
+    {
+      "term": "answering machine cassette",
+      "signals": [
+        {
+          "term": "answering machine cassette",
+          "source": "wikipedia",
+          "level": 70.71428571428571,
+          "ratio": 0.7692307692307692,
+          "z": -0.7917793924488672,
+          "detail": {
+            "article": "Answering_machine",
+            "recentDailyAvg": 71,
+            "baselineDailyAvg": 92
+          }
+        }
+      ],
+      "score": 41.6
+    },
+    {
+      "term": "conversation pit",
+      "signals": [
+        {
+          "term": "conversation pit",
+          "source": "wikipedia",
+          "level": 59.42857142857143,
+          "ratio": 0.8930232558139535,
+          "z": -0.40847694419391395,
+          "detail": {
+            "article": "Conversation_pit",
+            "recentDailyAvg": 59,
+            "baselineDailyAvg": 67
+          }
+        }
+      ],
+      "score": 41.5
+    },
+    {
+      "term": "8-track tape",
+      "signals": [
+        {
+          "term": "8-track tape",
+          "source": "wikipedia",
+          "level": 36.285714285714285,
+          "ratio": 0.8004201680672268,
+          "z": -0.45566850107842705,
+          "detail": {
+            "article": "8-track_tape",
+            "recentDailyAvg": 36,
+            "baselineDailyAvg": 45
+          }
+        }
+      ],
+      "score": 40.9
+    },
+    {
+      "term": "Popples",
+      "signals": [
+        {
+          "term": "Popples",
+          "source": "wikipedia",
+          "level": 61.57142857142857,
+          "ratio": 1.0831413612565444,
+          "z": 0.43329330290928575,
+          "detail": {
+            "article": "Popples",
+            "recentDailyAvg": 62,
+            "baselineDailyAvg": 57
+          }
+        },
+        {
+          "term": "Popples",
+          "source": "youtube",
+          "level": 247993,
+          "ratio": 0.5770015059772529,
+          "z": -1.0143204752447434,
+          "detail": {
+            "recentVideoCount": 79462,
+            "topOutlierScore": 0.17006142218345147
+          }
+        }
+      ],
+      "score": 40.8
+    },
+    {
+      "term": "roller rink",
+      "signals": [
+        {
+          "term": "roller rink",
+          "source": "youtube",
+          "level": 83946817,
+          "ratio": 1.2157324798728102,
+          "z": 0.373079648234328,
+          "detail": {
+            "recentVideoCount": 721300,
+            "topOutlierScore": 18.834772027996802
+          }
+        }
+      ],
+      "score": 40.6
+    },
+    {
+      "term": "Chuck E Cheese animatronics",
+      "signals": [
+        {
+          "term": "Chuck E Cheese animatronics",
+          "source": "wikipedia",
+          "level": 569.4285714285714,
+          "ratio": 0.8405883696817392,
+          "z": -1.2073977820583341,
+          "detail": {
+            "article": "Chuck_E._Cheese",
+            "recentDailyAvg": 569,
+            "baselineDailyAvg": 677
+          }
+        },
+        {
+          "term": "Chuck E Cheese animatronics",
+          "source": "youtube",
+          "level": 14801060,
+          "ratio": 1.2587709475266842,
+          "z": 0.5462592124293983,
+          "detail": {
+            "recentVideoCount": 232889,
+            "topOutlierScore": 5.387424064678318
+          }
+        }
+      ],
+      "score": 40.1
+    },
+    {
+      "term": "retro toys",
+      "signals": [
+        {
+          "term": "retro toys",
+          "source": "wikipedia",
+          "level": 166.14285714285714,
+          "ratio": 0.41142654992482536,
+          "z": -0.5022171880009427,
+          "detail": {
+            "article": "Toy_Story:_Retro_Roundup!",
+            "recentDailyAvg": 166,
+            "baselineDailyAvg": 404
+          }
+        },
+        {
+          "term": "retro toys",
+          "source": "youtube",
+          "level": 53306453,
+          "ratio": 1.2592886544848436,
+          "z": 0.5683074812118036,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 11.250567378113367
+          }
+        }
+      ],
+      "score": 39
+    },
+    {
+      "term": "80s nostalgia",
+      "signals": [
+        {
+          "term": "80s nostalgia",
+          "source": "wikipedia",
+          "level": 78.71428571428571,
+          "ratio": 0.8160947914095285,
+          "z": -1.1315269662839615,
+          "detail": {
+            "article": "1980s_nostalgia",
+            "recentDailyAvg": 79,
+            "baselineDailyAvg": 96
+          }
+        },
+        {
+          "term": "80s nostalgia",
+          "source": "youtube",
+          "level": 61961173,
+          "ratio": 1.0724902793925584,
+          "z": 0.48376718149357106,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 72.31020484763344
+          }
+        }
+      ],
+      "score": 38.9
+    },
+    {
+      "term": "Garbage Pail Kids",
+      "signals": [
+        {
+          "term": "Garbage Pail Kids",
+          "source": "wikipedia",
+          "level": 291,
+          "ratio": 0.9486552567237164,
+          "z": -0.178146373539697,
+          "detail": {
+            "article": "Garbage_Pail_Kids",
+            "recentDailyAvg": 291,
+            "baselineDailyAvg": 307
+          }
+        },
+        {
+          "term": "Garbage Pail Kids",
+          "source": "youtube",
+          "level": 578046,
+          "ratio": 1.0202374022969585,
+          "z": 0.09951312253912425,
+          "detail": {
+            "recentVideoCount": 50224,
+            "topOutlierScore": 0.20693660915083031
+          }
+        }
+      ],
+      "score": 38.1
+    },
+    {
+      "term": "Skip-It",
+      "signals": [
+        {
+          "term": "Skip-It",
+          "source": "youtube",
+          "level": 13184697,
+          "ratio": 1.1373481400578798,
+          "z": 0.24303777075866065,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 16.091471859054604
+          }
+        }
+      ],
+      "score": 37.8
+    },
+    {
+      "term": "latchkey kid",
+      "signals": [
+        {
+          "term": "latchkey kid",
+          "source": "wikipedia",
+          "level": 307,
+          "ratio": 1.0175590892948743,
+          "z": 0.11842570795311055,
+          "detail": {
+            "article": "Latchkey_kid",
+            "recentDailyAvg": 307,
+            "baselineDailyAvg": 302
+          }
+        },
+        {
+          "term": "latchkey kid",
+          "source": "youtube",
+          "level": 967891,
+          "ratio": 0.7014863213644454,
+          "z": -0.32886592280413207,
+          "detail": {
+            "recentVideoCount": 25636,
+            "topOutlierScore": 0.4661244289576743
+          }
+        }
+      ],
+      "score": 37.3
+    },
+    {
+      "term": "Are You Afraid of the Dark",
+      "signals": [
+        {
+          "term": "Are You Afraid of the Dark",
+          "source": "wikipedia",
+          "level": 414.85714285714283,
+          "ratio": 0.5331538202625379,
+          "z": -1.0753625610381916,
+          "detail": {
+            "article": "Are_You_Afraid_of_the_Dark?",
+            "recentDailyAvg": 415,
+            "baselineDailyAvg": 778
+          }
+        },
+        {
+          "term": "Are You Afraid of the Dark",
+          "source": "youtube",
+          "level": 128499668,
+          "ratio": 1.1317060283667952,
+          "z": 0.19760397674382799,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 18.948785279109867
+          }
+        }
+      ],
+      "score": 36.8
+    },
+    {
+      "term": "Care Bears",
+      "signals": [
+        {
+          "term": "Care Bears",
+          "source": "wikipedia",
+          "level": 425.42857142857144,
+          "ratio": 0.8688337263864239,
+          "z": -0.7204676927383158,
+          "detail": {
+            "article": "Care_Bears",
+            "recentDailyAvg": 425,
+            "baselineDailyAvg": 490
+          }
+        },
+        {
+          "term": "Care Bears",
+          "source": "youtube",
+          "level": 15258883,
+          "ratio": 0.7100484132996077,
+          "z": -1.0323287200582854,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 3.3110651529596526
+          }
+        }
+      ],
+      "score": 35
+    },
+    {
+      "term": "Pop Rocks",
+      "signals": [
+        {
+          "term": "Pop Rocks",
+          "source": "wikipedia",
+          "level": 148.71428571428572,
+          "ratio": 0.8855806039982987,
+          "z": -0.5716162121139403,
+          "detail": {
+            "article": "Pop_Rocks",
+            "recentDailyAvg": 149,
+            "baselineDailyAvg": 168
+          }
+        },
+        {
+          "term": "Pop Rocks",
+          "source": "youtube",
+          "level": 30411524,
+          "ratio": 0.8755038945112035,
+          "z": -0.356591199765971,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 7.413892627672307
+          }
+        }
+      ],
+      "score": 35
+    },
+    {
+      "term": "Def Leppard",
+      "signals": [
+        {
+          "term": "Def Leppard",
+          "source": "wikipedia",
+          "level": 1806.857142857143,
+          "ratio": 0.8348514851485149,
+          "z": -0.6318059688366733,
+          "detail": {
+            "article": "Def_Leppard",
+            "recentDailyAvg": 1807,
+            "baselineDailyAvg": 2164
+          }
+        },
+        {
+          "term": "Def Leppard",
+          "source": "youtube",
+          "level": 10243878,
+          "ratio": 1.0209516284796538,
+          "z": 0.08442521128650492,
+          "detail": {
+            "recentVideoCount": 686923,
+            "topOutlierScore": 17.20113904645028
+          }
+        }
+      ],
+      "score": 34.1
+    },
+    {
+      "term": "Slip'N Slide",
+      "signals": [
+        {
+          "term": "Slip'N Slide",
+          "source": "youtube",
+          "level": 177510115,
+          "ratio": 1.00930940498816,
+          "z": 0.03601250976074684,
+          "detail": {
+            "recentVideoCount": 670549,
+            "topOutlierScore": 4.267130716490266
+          }
+        }
+      ],
+      "score": 32.9
+    },
+    {
+      "term": "Jem and the Holograms",
+      "signals": [
+        {
+          "term": "Jem and the Holograms",
+          "source": "wikipedia",
+          "level": 290.42857142857144,
+          "ratio": 0.8661814308538968,
+          "z": -0.5278717824587921,
+          "detail": {
+            "article": "Jem_(TV_series)",
+            "recentDailyAvg": 290,
+            "baselineDailyAvg": 335
+          }
+        },
+        {
+          "term": "Jem and the Holograms",
+          "source": "youtube",
+          "level": 104392,
+          "ratio": 0.5762437631674983,
+          "z": -1.4634460378870646,
+          "detail": {
+            "recentVideoCount": 15423,
+            "topOutlierScore": 1.4730060947642805
+          }
+        }
+      ],
+      "score": 32.8
+    },
+    {
+      "term": "Masters of the Universe figures",
+      "signals": [
+        {
+          "term": "Masters of the Universe figures",
+          "source": "wikipedia",
+          "level": 487.42857142857144,
+          "ratio": 0.9420209828823854,
+          "z": -0.24110278064331464,
+          "detail": {
+            "article": "Masters_of_the_Universe",
+            "recentDailyAvg": 487,
+            "baselineDailyAvg": 517
+          }
+        },
+        {
+          "term": "Masters of the Universe figures",
+          "source": "youtube",
+          "level": 5615498,
+          "ratio": 0.8088915518074546,
+          "z": -0.25587911084841586,
+          "detail": {
+            "recentVideoCount": 238207,
+            "topOutlierScore": 15.022621425355865
+          }
+        }
+      ],
+      "score": 32
+    },
+    {
+      "term": "Troll dolls",
+      "signals": [
+        {
+          "term": "Troll dolls",
+          "source": "wikipedia",
+          "level": 186.57142857142858,
+          "ratio": 0.8961573650503202,
+          "z": -0.5537690847282977,
+          "detail": {
+            "article": "Troll_doll",
+            "recentDailyAvg": 187,
+            "baselineDailyAvg": 208
+          }
+        },
+        {
+          "term": "Troll dolls",
+          "source": "youtube",
+          "level": 9925316,
+          "ratio": 0.5517298226503213,
+          "z": -0.8917215808108417,
+          "detail": {
+            "recentVideoCount": 963242,
+            "topOutlierScore": 9.818919126136805
+          }
+        }
+      ],
+      "score": 32
+    },
+    {
+      "term": "Blockbuster Video",
+      "signals": [
+        {
+          "term": "Blockbuster Video",
+          "source": "wikipedia",
+          "level": 712,
+          "ratio": 0.8041303646337528,
+          "z": -0.728336448309655,
+          "detail": {
+            "article": "Blockbuster_(retailer)",
+            "recentDailyAvg": 712,
+            "baselineDailyAvg": 885
+          }
+        },
+        {
+          "term": "Blockbuster Video",
+          "source": "youtube",
+          "level": 48008031,
+          "ratio": 0.5118392992905658,
+          "z": -0.8220994422328719,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 133.5431377583092
+          }
+        }
+      ],
+      "score": 32
+    },
+    {
+      "term": "Columbia House",
+      "signals": [
+        {
+          "term": "Columbia House",
+          "source": "wikipedia",
+          "level": 99,
+          "ratio": 0.9568519157749397,
+          "z": -0.13771484695077027,
+          "detail": {
+            "article": "Columbia_House",
+            "recentDailyAvg": 99,
+            "baselineDailyAvg": 103
+          }
+        },
+        {
+          "term": "Columbia House",
+          "source": "youtube",
+          "level": 1680144,
+          "ratio": 0.21182565245149315,
+          "z": -0.9640441819836166,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 2.1418375881917853
+          }
+        }
+      ],
+      "score": 32
+    },
+    {
+      "term": "hair metal",
+      "signals": [
+        {
+          "term": "hair metal",
+          "source": "wikipedia",
+          "level": 561.7142857142857,
+          "ratio": 0.8784302044159809,
+          "z": -1.5423584069686405,
+          "detail": {
+            "article": "Glam_metal",
+            "recentDailyAvg": 562,
+            "baselineDailyAvg": 639
+          }
+        },
+        {
+          "term": "hair metal",
+          "source": "youtube",
+          "level": 4173652,
+          "ratio": 0.2899629194612675,
+          "z": -0.9977622467047167,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 13.929329841665423
+          }
+        }
+      ],
+      "score": 32
+    },
+    {
+      "term": "cassette single",
+      "signals": [
+        {
+          "term": "cassette single",
+          "source": "youtube",
+          "level": 3014208,
+          "ratio": 0.877099165115861,
+          "z": -0.1337332282771724,
+          "detail": {
+            "recentVideoCount": 926153,
+            "topOutlierScore": 0.9363827582626116
+          }
+        }
+      ],
+      "score": 32
+    },
+    {
+      "term": "jelly shoes",
+      "signals": [
+        {
+          "term": "jelly shoes",
+          "source": "youtube",
+          "level": 7458476,
+          "ratio": 0.8967086472799983,
+          "z": -0.1506071874425956,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 205.00231607971682
+          }
+        }
+      ],
+      "score": 32
+    },
+    {
+      "term": "TV dinner tray",
+      "signals": [
+        {
+          "term": "TV dinner tray",
+          "source": "youtube",
+          "level": 755949,
+          "ratio": 0.49189593053012304,
+          "z": -0.6563504940602382,
+          "detail": {
+            "recentVideoCount": 888065,
+            "topOutlierScore": 0.5820046685801854
+          }
+        }
+      ],
+      "score": 31.7
+    },
+    {
+      "term": "Schoolhouse Rock",
+      "signals": [
+        {
+          "term": "Schoolhouse Rock",
+          "source": "wikipedia",
+          "level": 285.14285714285717,
+          "ratio": 0.8268719577450203,
+          "z": -0.6947793058902819,
+          "detail": {
+            "article": "Schoolhouse_Rock!",
+            "recentDailyAvg": 285,
+            "baselineDailyAvg": 345
+          }
+        },
+        {
+          "term": "Schoolhouse Rock",
+          "source": "youtube",
+          "level": 326474,
+          "ratio": 0.40267688735647367,
+          "z": -0.8574935453125007,
+          "detail": {
+            "recentVideoCount": 400750,
+            "topOutlierScore": 0.5233292331641083
+          }
+        }
+      ],
+      "score": 30.8
+    },
+    {
+      "term": "Speak & Spell",
+      "signals": [
+        {
+          "term": "Speak & Spell",
+          "source": "wikipedia",
+          "level": 121.71428571428571,
+          "ratio": 0.9004756033116083,
+          "z": -0.5933753143316282,
+          "detail": {
+            "article": "Speak_&_Spell_(toy)",
+            "recentDailyAvg": 122,
+            "baselineDailyAvg": 135
+          }
+        },
+        {
+          "term": "Speak & Spell",
+          "source": "youtube",
+          "level": 294900,
+          "ratio": 0.060619428187561324,
+          "z": -0.7390431349791343,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 0.04788633287564829
+          }
+        }
+      ],
+      "score": 30.7
+    },
+    {
+      "term": "90s nostalgia",
+      "signals": [
+        {
+          "term": "90s nostalgia",
+          "source": "wikipedia",
+          "level": 36,
+          "ratio": 0.8515911010982822,
+          "z": -0.394602982791421,
+          "detail": {
+            "article": "1990s_nostalgia",
+            "recentDailyAvg": 36,
+            "baselineDailyAvg": 42
+          }
+        },
+        {
+          "term": "90s nostalgia",
+          "source": "youtube",
+          "level": 294295513,
+          "ratio": 0.8642767998930472,
+          "z": -2.1488644819022933,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 218.19911392405064
+          }
+        }
+      ],
+      "score": 28
+    },
+    {
+      "term": "Salute Your Shorts",
+      "signals": [
+        {
+          "term": "Salute Your Shorts",
+          "source": "wikipedia",
+          "level": 115.71428571428571,
+          "ratio": 0.5533731853116993,
+          "z": -0.40864523031966854,
+          "detail": {
+            "article": "Salute_Your_Shorts",
+            "recentDailyAvg": 116,
+            "baselineDailyAvg": 209
+          }
+        },
+        {
+          "term": "Salute Your Shorts",
+          "source": "youtube",
+          "level": 525782,
+          "ratio": 0.322560059287317,
+          "z": -1.8593710586911314,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 1.5437644274061675
+          }
+        }
+      ],
+      "score": 27.3
+    },
+    {
+      "term": "Generation X",
+      "signals": [
+        {
+          "term": "Generation X",
+          "source": "wikipedia",
+          "level": 3517.4285714285716,
+          "ratio": 0.8200021647364433,
+          "z": -1.2031640968755215,
+          "detail": {
+            "article": "Generation_X",
+            "recentDailyAvg": 3517,
+            "baselineDailyAvg": 4290
+          }
+        },
+        {
+          "term": "Generation X",
+          "source": "youtube",
+          "level": 55793999,
+          "ratio": 0.900159251494531,
+          "z": -0.36729337296083747,
+          "detail": {
+            "recentVideoCount": 1000000,
+            "topOutlierScore": 52.04861744276472
+          }
+        }
+      ],
+      "score": 26.5
+    },
+    {
+      "term": "vintage thrift haul",
+      "signals": [
+        {
+          "term": "vintage thrift haul",
+          "source": "youtube",
+          "level": 24728420,
+          "ratio": 0.6000077728747357,
+          "z": -0.704675514937776,
+          "detail": {
+            "recentVideoCount": 653140,
+            "topOutlierScore": 85.67544006749533
+          }
+        }
+      ],
+      "score": 26.5
+    }
+  ],
+  "candidates": [],
+  "degraded": [
+    "Reddit (no credentials)",
+    "eBay (no credentials)"
+  ]
+}
